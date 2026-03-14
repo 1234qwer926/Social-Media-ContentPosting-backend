@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+apscheduler
+playwright
+beautifulsoup4
+python-dotenv
+httpx
+openai
+pydantic
+pydantic-settings
+alembic

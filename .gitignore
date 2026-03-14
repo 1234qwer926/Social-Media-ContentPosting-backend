@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment and secrets
+.env
+twitter_cookies.json
+
+# Logs
+*.log
+uvicorn.log
+
+# Editor files
+.vscode/
+.idea/
